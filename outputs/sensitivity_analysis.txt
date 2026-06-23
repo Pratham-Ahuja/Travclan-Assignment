@@ -1,0 +1,27 @@
+Scenario 1
+
+Retention success = 100%
+
+Customers retained = 10,000
+
+-----------------------------------
+
+Scenario 2
+
+Retention success = 75%
+
+Effective customers retained = 7,500
+
+-----------------------------------
+
+Scenario 3
+
+Retention success = 50%
+
+Effective customers retained = 5,000
+
+-----------------------------------
+
+Break-even point:
+
+If retention effectiveness falls below acquisition effectiveness, acquisition becomes preferable.

@@ -1,0 +1,8 @@
+AI Usage Note
+
+1. ChatGPT was used to generate the initial Python code structure.
+2. SQL queries were generated with AI assistance and manually verified.
+3. The Frankfurter API integration required manual debugging.
+4. Error handling and timeout logic were manually added.
+5. Date parsing and keep_default_na=False were manually corrected.
+6. Visualization code was adjusted after testing.

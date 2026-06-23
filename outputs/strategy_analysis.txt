@@ -1,0 +1,28 @@
+Budget = ₹50,00,000
+
+Acquisition Strategy
+
+CAC = ₹3,000
+
+New customers acquired:
+
+50,00,000 / 3,000 = 1667 customers
+
+Average customer lifetime spend × 1667 gives total lifetime revenue.
+
+Assuming only 20% of lifetime spend is realized in Year 1:
+
+Year 1 revenue = 0.20 × Lifetime Revenue.
+
+
+Retention Strategy
+
+Retention discount = ₹500
+
+50,00,000 / 500 = 10,000 customers
+
+This assumes every discount successfully retains one customer.
+
+Recommendation:
+
+Allocate majority of budget to retention because retention cost is six times lower than acquisition cost.

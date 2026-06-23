@@ -1,0 +1,21 @@
+Break-even Analysis
+
+Budget = ₹50,00,000
+
+Acquisition
+
+CAC = ₹3,000
+
+Customers Acquired = 1667
+
+Retention
+
+Retention Cost = ₹500
+
+Customers Retained = 10,000
+
+Break-even retention effectiveness:
+
+1667 / 10000 = 16.67%
+
+Therefore, if at least 16.67% of targeted customers are successfully retained, retention becomes more efficient than acquisition.

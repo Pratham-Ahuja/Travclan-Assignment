@@ -1,0 +1,21 @@
+Schema Normalization
+
+Three tables were created:
+
+1. Customers
+2. Properties
+3. Bookings
+
+Property names may repeat across cities; therefore property_id is used as the primary identifier.
+
+Constraint:
+
+CHECK(checkout_date > checkin_date)
+
+prevents invalid stays.
+
+Index:
+
+CREATE INDEX idx_customer ON bookings(customer_id)
+
+was added because customer-level window functions are frequently used.
